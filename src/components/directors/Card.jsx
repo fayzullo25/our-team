@@ -20,10 +20,10 @@ const infoDirectors = [
 ];
 const Card = () => {
   return (
-    <div className="flex flex-col md:flex-wrap md:flex-row md:gap-x-2 md:justify-center  items-center gap-[52px]">
+    <div className="flex flex-col md:flex-wrap md:flex-row md:gap-x-2 md:justify-center lg:px-[150px] lg:justify-between flex-nowrap  items-center gap-[52px]">
       {infoDirectors.map((director) => {
         return (
-          <div className="relative md:w-[40%] w-[90%] h-[300px] bg-[#012F34] flex justify-center items-center flex-col gap-[16px]">
+          <div className="relative md:w-[40%] w-[90%] lg:w-[30%]  h-[300px] bg-[#012F34] flex justify-center items-center flex-col gap-[16px]">
             <img
               className="w-[96px] h-[96px] border-2 rounded-full"
               src={director.image}
